@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exchange</title>
+</head>
+<body>
+    <h2 id="tl"></h2>
+    <h2 id="euro"></h2>
+    <h2 id="yen"></h2>
+
+    <script>
+        let tl = prompt("Mebleg daxil edin (AZN):")
+        let netice = document.getElementById("tl")
+        netice.innerHTML = "AZN:" + tl + " AZN"
+
+        let euro = tl /1.7
+        let netice2 = document.getElementById("euro")
+        netice2.innerHTML = "EUR: " + euro.toFixed(2) + " EUR"
+
+        let yen = tl * 20
+        let netice3 = document.getElementById("yen")
+        netice3.innerHTML = "JPY: " + yen.toFixed(2) + " JPY"
+    </script>
+</body>
+</html>
